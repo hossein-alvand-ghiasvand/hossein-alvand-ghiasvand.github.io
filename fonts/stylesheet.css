@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'swiper-icons';
+    src: url('swiper-icons.eot');
+    src: url('swiper-icons.eot?#iefix') format('embedded-opentype'),
+        url('swiper-icons.woff2') format('woff2'),
+        url('swiper-icons.woff') format('woff'),
+        url('swiper-icons.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
